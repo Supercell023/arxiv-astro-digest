@@ -2086,7 +2086,27 @@
     "2612.17311": "2026-12-12",
     "2612.16274": "2026-12-12",
     "2612.17304": "2026-12-12",
-    "2612.17295": "2026-12-12"
+    "2612.17295": "2026-12-12",
+    "rss:physorg:881b5b8b41112515012f2279": "2026-12-13",
+    "rss:physorg:0bdd5b15fbd30508d15dc1bb": "2026-12-13",
+    "rss:physorg:915a5fc5952655ce994a202a": "2026-12-13",
+    "rss:universetoday:d7ebe7bda091f1f096d8c845": "2026-12-13",
+    "rss:nasa:ecbf1e2777cb399c99cb12f9": "2026-12-13",
+    "rss:nasa:ac4fc30a47316338208588e3": "2026-12-13",
+    "rss:nasa:db607302f9fc3096c1e2c7ef": "2026-12-13",
+    "rss:nasa:2514b2c1b32ed246a11b8b45": "2026-12-13",
+    "rss:nasa:a45ae1759ecdbc29e781d411": "2026-12-13",
+    "rss:physorg-physics:74c2ad28063536d3fe0cfc90": "2026-12-13",
+    "rss:sciencedaily-physics:68fc3d42ada14a42bd89bf0c": "2026-12-13",
+    "rss:sciencedaily-physics:bf258c8e85de724140e50536": "2026-12-13",
+    "rss:physorg-physics:2eea47298b9fbad0f203355a": "2026-12-13",
+    "rss:physorg-chemistry:f9b553c0f0f7e440d3f1d0c7": "2026-12-13",
+    "rss:physorg-chemistry:675bcc9289a2f53b8d1fa77a": "2026-12-13",
+    "2612.17150": "2026-12-13",
+    "2612.17161": "2026-12-13",
+    "2612.17135": "2026-12-13",
+    "2612.17280": "2026-12-13",
+    "2612.17138": "2026-12-13"
   },
   "daily": {
     "2026-10-26": {
@@ -2472,13 +2492,13 @@
       "astro-ph.IM": 1,
       "astro-ph.CO": 11,
       "astro-ph.SR": 7,
-      "gr-qc": 6,
+      "gr-qc": 7,
       "hep-ph": 3
     },
     "2026-12-07": {
       "astro-ph.SR": 6,
       "astro-ph.CO": 7,
-      "astro-ph.GA": 9,
+      "astro-ph.GA": 10,
       "astro-ph.HE": 3,
       "hep-ph": 2,
       "stat.ME": 1,
@@ -2493,7 +2513,7 @@
       "astro-ph.EP": 1
     },
     "2026-12-09": {
-      "astro-ph.GA": 25,
+      "astro-ph.GA": 27,
       "astro-ph.CO": 10,
       "hep-ph": 4,
       "astro-ph.SR": 7,
@@ -2524,20 +2544,20 @@
   },
   "fetched": {
     "astrobites": "2026-10-26",
-    "aasnova": "2026-12-12",
-    "nasa": "2026-12-10",
-    "physorg": "2026-12-12",
-    "universetoday": "2026-12-12",
+    "aasnova": "2026-12-13",
+    "nasa": "2026-12-13",
+    "physorg": "2026-12-13",
+    "universetoday": "2026-12-13",
     "esa": "2026-12-11",
     "eso": "2026-12-08",
     "desi": "2026-12-08",
     "keck": "2026-12-08",
-    "physorg-physics": "2026-12-12",
-    "sciencedaily-physics": "2026-12-12",
-    "physorg-chemistry": "2026-12-12",
-    "sciencedaily-chemistry": "2026-12-12",
-    "smithsonian-history": "2026-12-12",
-    "sciencedaily-archaeology": "2026-12-12"
+    "physorg-physics": "2026-12-13",
+    "sciencedaily-physics": "2026-12-13",
+    "physorg-chemistry": "2026-12-13",
+    "sciencedaily-chemistry": "2026-12-13",
+    "smithsonian-history": "2026-12-13",
+    "sciencedaily-archaeology": "2026-12-13"
   },
   "observations": {
     "2610.35570": {
@@ -10279,36 +10299,25 @@
     "2612.15636": {
       "day": "2026-12-10",
       "category": "astro-ph.GA"
+    },
+    "2612.15611": {
+      "day": "2026-12-09",
+      "category": "astro-ph.GA"
+    },
+    "2612.15602": {
+      "day": "2026-12-09",
+      "category": "astro-ph.GA"
+    },
+    "2612.14676": {
+      "day": "2026-12-08",
+      "category": "gr-qc"
+    },
+    "2612.14548": {
+      "day": "2026-12-07",
+      "category": "astro-ph.GA"
     }
   },
   "materials": {
-    "rss:universetoday:07e7b010bb526ca192bea7a3": {
-      "id": "rss:universetoday:07e7b010bb526ca192bea7a3",
-      "kind": "secondary",
-      "title": "NASA Data Yields New Method for Hunting Hard-to-Find Pulsars",
-      "source": "Universe Today",
-      "date": "2026-12-06",
-      "text": "An international team of scientists has developed a method that can find pulsars in publicly available NASA data about a million times faster than before. This opens the door to discovering many more of these rapidly spinning objects, including pulsars in binary systems.",
-      "url": "https://www.universetoday.com/articles/nasa-data-yields-new-method-for-hunting-hard-to-find-pulsars"
-    },
-    "rss:universetoday:1808caf5516a74f4a5906758": {
-      "id": "rss:universetoday:1808caf5516a74f4a5906758",
-      "kind": "secondary",
-      "title": "Can The Milky Way's Gravitational Tides Explain The Puzzling Hot Jupiters?",
-      "source": "Universe Today",
-      "date": "2026-12-06",
-      "text": "Astronomers are still searching for an explanation for Hot Jupiters. They're giant planets on extremely close orbits to their stars. They should be destroyed by spiralling into their stars, yet they've been found orbiting really old stars. New research can explain many of them, and the Milky Way's gravitational tides are responsible.",
-      "url": "https://www.universetoday.com/articles/can-the-milky-ways-gravitational-tides-explain-the-puzzling-hot-jupiters"
-    },
-    "rss:physorg:af6582f98c46dd91d02f3ce8": {
-      "id": "rss:physorg:af6582f98c46dd91d02f3ce8",
-      "kind": "secondary",
-      "title": "Gaia unveils 2-billion-star map of our galaxy and beyond",
-      "source": "Phys.org 天文",
-      "date": "2026-12-06",
-      "text": "The European Space Agency's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission's 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of \"dormant\" black holes ever found lurking around other stars, and forms the most extensive survey of our galaxy and its surroundings.",
-      "url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html"
-    },
     "doi:10.3847/1538-4357/aec14b": {
       "id": "doi:10.3847/1538-4357/aec14b",
       "kind": "paper",
@@ -10490,13 +10499,13 @@
       "url": "https://arxiv.org/abs/2612.11680v1"
     },
     "2612.11672": {
-      "id": "2612.11672v1",
+      "id": "2612.11672v2",
       "kind": "paper",
       "title": "Wayfinding: Stellar Streams Discovered with Gaia DR4 and DELVE DR3",
       "source": "arXiv",
       "date": "2026-12-08",
-      "text": "We present $19$ new stellar stream candidates, $8$ of which we consider strong, and $3$ candidate extensions of known streams, found by combining deep DECam photometry from DELVE DR3 (the DECam Local Volume Exploration survey, Data Release 3) with proper motions from Gaia Data Release 4 (DR4). The candidates are faint, with stellar masses of $\\sim10^{2}-10^{4}\\,M_{\\odot}$ in the detected segments and mean surface brightnesses of $33-37\\,\\mathrm{mag\\,arcsec^{-2}}$, and the two narrowest have widths of $36-45\\,\\mathrm{pc}$, comparable to those of globular cluster streams. The DR4 proper motions are precise enough to select main-sequence stars in halo streams out to $\\sim20\\,\\mathrm{kpc}$ and giants well beyond. We search the combined catalog over $\\sim16{,}000\\,\\mathrm{deg^{2}}$ of the southern sky with Wayfinding, a method that looks for groups of stars that share a proper motion and lie ",
-      "url": "https://arxiv.org/abs/2612.11672v1"
+      "text": "We present 18 new stellar stream candidates, 7 of which we consider strong, and 3 candidate extensions of known streams, found by combining deep DECam photometry from DELVE DR3 (the DECam Local Volume Exploration survey, Data Release 3) with proper motions from Gaia Data Release 4 (DR4). The candidates are faint, with stellar masses of $\\sim 10^2$--$10^4$ M$_\\odot$ in the detected segments and mean surface brightnesses of 33--37 mag arcsec$^{-2}$, and the two narrowest have widths of 38--45 pc, comparable to those of globular cluster streams. The DR4 proper motions are precise enough to select main-sequence stars in halo streams out to $\\sim$20 kpc and giants well beyond. We search the combined catalog over $\\sim$16,000 deg$^2$ of the southern sky with Wayfinding, a method that looks for groups of stars that share a proper motion and lie on an old, metal-poor isochrone, without using the",
+      "url": "https://arxiv.org/abs/2612.11672v2"
     },
     "2612.11632": {
       "id": "2612.11632v1",
@@ -10634,13 +10643,13 @@
       "url": "https://arxiv.org/abs/2612.11043v1"
     },
     "2612.10982": {
-      "id": "2612.10982v1",
+      "id": "2612.10982v2",
       "kind": "paper",
-      "title": "Proper Motions of M31 and M33 Using Supergiant Stars with Gaia DR4: Tighter Constraints on a Milky Way--Andromeda Merger",
+      "title": "Proper Motions of M31 and M33 From Gaia DR4: Tighter Constraints on a Milky Way--Andromeda Merger",
       "source": "arXiv",
       "date": "2026-12-07",
-      "text": "Precise systemic proper motions (PMs) of M31 and M33 are essential for determining the dynamical evolution of the Local Group, yet earlier Gaia measurements suffered from large uncertainties and color-dependent offsets. Using Gaia DR4 astrometry, we measure the systemic PMs of M31 and M33 from clean samples of 1713 and 1292 disk supergiants. The blue and red supergiant subsamples yield mutually consistent systemic PMs in both galaxies, eliminating the large color-dependent discrepancies seen in Gaia DR3. Tests based on our M31 parent catalog further demonstrate the importance of stringent member selection, as residual Milky Way (MW) foreground disk contamination can introduce substantial systematic biases, particularly in the $μ_δ$ component of the red stellar sample. Combining both subsamples and using background quasars to correct for the zero-point offsets, we derive a heliocentric sy",
-      "url": "https://arxiv.org/abs/2612.10982v1"
+      "text": "Precise systemic proper motions (PMs) of M31 and M33 are essential for determining the dynamical evolution of the Local Group, yet earlier Gaia measurements suffered from large uncertainties and color-dependent offsets. Using Gaia DR4 astrometry, we measure the systemic PMs of M31 and M33 from clean samples of 1713 and 1292 disk supergiants. The blue and red supergiant subsamples yield mutually consistent systemic PMs in both galaxies, eliminating the large color-dependent discrepancies seen in Gaia DR3. Tests on our M31 parent catalog further demonstrate the importance of stringent member selection in systemic PM measurements, as residual Milky Way (MW) foreground disk contamination can introduce substantial systematic biases, particularly in $μ_δ$ for the red and full samples. Combining both subsamples and using background quasars to correct for the zero-point offsets, we derive a heli",
+      "url": "https://arxiv.org/abs/2612.10982v2"
     },
     "2612.10894": {
       "id": "2612.10894v1",
@@ -10688,13 +10697,13 @@
       "url": "https://arxiv.org/abs/2612.10665v1"
     },
     "2612.10659": {
-      "id": "2612.10659v1",
+      "id": "2612.10659v2",
       "kind": "paper",
       "title": "Survival of Binary Black Hole Minidisks During Late Inspiral: Spiral Wave Driven Accretion and Tidal Expulsion",
       "source": "arXiv",
       "date": "2026-12-07",
       "text": "We present a systematic numerical study to determine under what conditions the circum-component accretion disks (``minidisks'') in a black hole binary survive the late stages of inspiral until merger. This study is motivated by two types of systems: massive black hole binaries that have viscously decoupled from a circumbinary gas disk, and stellar-mass binaries where one component has retained a fossil gas disk from an earlier phase of mass transfer. We perform high-resolution, grid-based hydrodynamics simulations of black hole binaries surrounded solely by their minidisks, focusing on the rate at which gas either drains into the component black holes or leaks across the outer Lagrange points and enters circumbinary orbits. We find that spiral waves launched by the tidal field of the companion act as an $α$-viscosity in the disks and can dominate the accretion process, especially toward ",
-      "url": "https://arxiv.org/abs/2612.10659v1"
+      "url": "https://arxiv.org/abs/2612.10659v2"
     },
     "2612.10554": {
       "id": "2612.10554v1",
@@ -10812,150 +10821,6 @@
       "date": "2026-12-07",
       "text": "Gaia Data Release 4 (DR4) lists 126 dormant stellar-mass black-hole (BH) candidates: 26 solid, 29 uncertain (confidence-level-2), and 71 refuted. Independent radial-velocity (RV) and stellar characterization are essential to test astrometric orbits against photocentric dilution, multiplicity, and systematics. We combine 2822 Gaia RVS epoch RVs (1820 valid) with 438 archival optical spectra of 37 targets. On the eight solid AstroSpectroSB1 systems, our pipeline recovers Gaia's published RV amplitudes ($K_{\\rm cat}$) to within 0.0--1.9% ($K_{\\rm RVS}/K_{\\rm cat}=0.981$--$1.012$). We apply MCMC Keplerian fits to the 7 best-sampled purely astrometric (Orbital) confidence-level-2 candidates, projecting Gaia's inclination-free mass function by $|\\sin i|$ to predict $K_{\\rm pred}$, and confirm the astrometric orbits of four systems (Gaia-BHOI-042, 043, 098/LSS 1922, and 109); Gaia-BHOI-104 is a",
       "url": "https://arxiv.org/abs/2612.09953v1"
-    },
-    "2612.09829": {
-      "id": "2612.09829v1",
-      "kind": "paper",
-      "title": "Constraining the Geometry of Little Red Dots from their Scattering-Broadened Emission Lines",
-      "source": "arXiv",
-      "date": "2026-12-06",
-      "text": "The broad Balmer emission lines (\\(\\text{FWHM} \\sim 1000\\text{--}3000\\;{\\rm km\\;s^{-1}}\\)) of JWST's ``Little Red Dots'' (LRDs) are widely attributed to thermal electron (Thomson) scattering in dense gas envelopes around accreting black holes. We systematically compare three basic scattering geometries---backlit, reflection, and intrinsic formation---and show that each exhibits distinct spectral signatures and observational challenges. \\textbf{(1)}~Backlit: a narrow line, transmitted through an external scattering screen, acquires an exponential profile \\(e^{-|v|/w}\\) with a width \\(w\\sim0.8τv_e\\) (where \\(v_e\\) is the electron thermal speed and \\(τ\\) is the scattering optical depth); matching observed LRD widths requires fine-tuning the optical depth to \\( 1 \\lesssim τ\\lesssim 3 \\). \\textbf{(2)}~Reflection off an optically thick scattering medium avoids the fine-tuning of \\(τ\\), produci",
-      "url": "https://arxiv.org/abs/2612.09829v1"
-    },
-    "2612.09689": {
-      "id": "2612.09689v1",
-      "kind": "paper",
-      "title": "On the electronic absorption spectra of specific aromatic molecules in space",
-      "source": "arXiv",
-      "date": "2026-12-06",
-      "text": "Like radio rotational transitions, ultraviolet (UV) and visible electronic transitions of molecules are sensitive to their skeletal characteristics, and hence the electronic absorption spectra offer a promising probe of individual aromatic molecules in the interstellar medium (ISM). To facilitate UV space telescopes to search for specific aromatic molecules in the ISM, we compute the electronic absorption spectra of ten cyano-substituted aromatic molecules as well as benzene and indene. These molecules have already been detected in the ISM through their radio rotational spectra, except benzene for which the detection was based on its $ν_4$ bending band at $\\sim$14.85$\\,{\\rm μm}$. We perform quantum chemical calculations, by using density functional theory with the B3LYP hybrid functional and the 6-31+G(d) basis set. We benchmark this method against CAM-B3LYP, $ω$B97X-D, and EOM-CCSD calc",
-      "url": "https://arxiv.org/abs/2612.09689v1"
-    },
-    "2612.09673": {
-      "id": "2612.09673v1",
-      "kind": "paper",
-      "title": "Removing bright A-team sources from MWA Phase II drift-scan visibilities with a delay-fringe-rate filter",
-      "source": "arXiv",
-      "date": "2026-12-06",
-      "text": "Bright off-axis radio sources are a leading systematic in 21-cm power-spectrum measurements with wide-field arrays. In the Murchison Widefield Array (MWA) Phase II drift scan of project G0031, Fornax A dominates the foregrounds for pointing centres (PCs) at right ascension $α\\approx 22^\\circ$ - $70^\\circ$. We adapt a delay-fringe-rate (DFR) source-subtraction filter to the compact MWA, where an off-axis source is separable in delay on only a few percent of the baselines. The shape of each source is fixed, and its apparent spectrum is fitted to every snapshot. We subtract five A-team sources (Fornax A, Pictor A, the Crab, Hydra A and Cygnus A) from all 163 PCs on ten nights (1391 snapshots). The fitted flux of Fornax A follows the primary beam through the sidelobe, null and main lobe, peaking at $410 \\pm 52$ Jy. Where Fornax A is in the main lobe, it accounts for 75% of the coherent power",
-      "url": "https://arxiv.org/abs/2612.09673v1"
-    },
-    "2612.09545": {
-      "id": "2612.09545v1",
-      "kind": "paper",
-      "title": "Evidence for a relativistic dipole in galaxy clustering on linear scales",
-      "source": "arXiv",
-      "date": "2026-12-06",
-      "text": "Galaxy clustering encodes the motion of matter not only through redshift-space distortions but also through relativistic perturbations to galaxy fluxes. The latter generate a distinctive asymmetry in the cross-correlation of bright and faint galaxies. Using the first data release of the Dark Energy Spectroscopic Instrument, we report, to our knowledge, the first observational evidence for this relativistic dipole at comoving pair separations of $30$--$120{\\rm Mpc}/h$. Over $0.10<z<0.30$, we measure an amplitude relative to the linear prediction of $A=1.01\\pm0.24$ (statistical) $\\pm0.07$ (systematic). The amplitude is $4.17σ_{\\rm JK}$ using the jackknife statistical error and $3.95σ_{\\rm perm}$ using the flux-label permutation scatter. Across ten pairs of flux-selected populations, the measured dipoles track the predicted variation with a slope of $1.20\\pm0.24$, supporting Doppler magnifi",
-      "url": "https://arxiv.org/abs/2612.09545v1"
-    },
-    "2612.09538": {
-      "id": "2612.09538v1",
-      "kind": "paper",
-      "title": "Cosmological Neutrino-Mass Constraints across Dark-Energy Parameterizations",
-      "source": "arXiv",
-      "date": "2026-12-06",
-      "text": "Cosmological constraints on the total neutrino mass depend on the dark-energy model and observational data. This study combines DESI DR2 baryon acoustic oscillation (BAO) and cosmic microwave background (CMB) data with three supernova samples (Pantheon+, Union3, and DES-Dovekie) to constrain seven cosmological models: $Λ$CDM, $w$CDM, and five dynamical dark energy models, namely the Chevallier-Polarski-Linder (CPL), Barboza-Alcaniz (BA), exponential (EXP), Jassal-Bagla-Padmanabhan (JBP), and logarithmic (LOG) models. The 95% upper limits on the total neutrino mass are $0.0683\\sim0.0706\\,\\mathrm{eV}$ for $Λ$CDM and $0.0631\\sim0.0661\\,\\mathrm{eV}$ for $w$CDM. Among the five dynamical dark-energy models, JBP gives the tightest limits, while LOG gives the weakest. Parameter degeneracies are further examined, and the analysis is extended by allowing $N_{\\rm eff}$ to vary and including cosmic-",
-      "url": "https://arxiv.org/abs/2612.09538v1"
-    },
-    "2612.09424": {
-      "id": "2612.09424v1",
-      "kind": "paper",
-      "title": "Unveiling the Quenching Mode of Dwarf Galaxies Beyond Redshift z = 1 with JWST Image Stacking",
-      "source": "arXiv",
-      "date": "2026-12-06",
-      "text": "Recent JWST observations have revealed that dwarf galaxies start to cease star formation at redshifts z > 1, yet the quenching process remains unclear. In this study, we selected a large sample of 3405 dwarf galaxies with stellar masses below $10^{9.5}\\,M_\\odot$ and redshifts ranging from 1.0 to 1.5 across all five CANDELS fields. By utilizing multi-wavelength imaging data from both JWST and HST, we examined the growth patterns and modes of star formation quenching in dwarf galaxies during the cosmic noon era. Based on their specific star formation rates (sSFR), we categorized the sample into three subgroups: star-forming dwarf galaxies below and above the star formation main sequence (SFMS), and quiescent dwarf galaxies. To analyze the UVJ color profiles of these three subgroups of dwarf galaxies, we applied the image stacking technique. This method improves the signal-to-noise ratio an",
-      "url": "https://arxiv.org/abs/2612.09424v1"
-    },
-    "2612.09353": {
-      "id": "2612.09353v1",
-      "kind": "paper",
-      "title": "Introducing Diffsky: A Differentiable Model of the Galaxy-Halo Connection",
-      "source": "arXiv",
-      "date": "2026-12-06",
-      "text": "We present Diffsky, a differentiable forward model of the spectral energy distributions (SEDs) of cosmological populations of galaxies. Diffsky is a parametric model for the probabilistic galaxy-halo connection, $P(θ_{\\rm gal}\\vertθ_{\\rm halo})$: the probability that a dark matter halo with properties $θ_{\\rm halo}$ hosts a galaxy with properties $θ_{\\rm gal}.$ In this paper, we introduce the Diffsky model, and we describe our framework for optimization and inference using COSMOS and SDSS as example datasets. We also present our methodology for creating synthetic galaxy catalogs; Diffsky can produce mock galaxy catalogs by either populating the merger trees of a cosmological N-body simulation, or by populating a synthetic halo lightcone generated on-the-fly. Our differentiable implementation in JAX facilitates the use of gradient-based techniques for optimization and inference; our publi",
-      "url": "https://arxiv.org/abs/2612.09353v1"
-    },
-    "2612.09307": {
-      "id": "2612.09307v1",
-      "kind": "paper",
-      "title": "Squashed Black Hole with Scalar Hair",
-      "source": "arXiv",
-      "date": "2026-12-06",
-      "text": "We propose models that generate a black hole geometry with a horizon that has a general shape but is topologically homeomorphic to the two-dimensional sphere. The black hole also has scalar hair. We use the formulation of reconstruction, where we systematically construct a model, one of whose solutions is a given or assumed geometry, and use Einstein's gravity coupled with four scalar fields. The thermodynamics of the obtained black hole geometry is also investigated for the case that the spacetime is asymptotically Minkowski and static, but the horizon has a general shape. We find that the temperature is obtained from the surface gravity as usual, and the entropy is proportional to the area of the black hole horizon as in the Bekenstein-Hawking entropy, but the area is different from that in spherically symmetric black holes. Therefore, the relation between the temperature and the entro",
-      "url": "https://arxiv.org/abs/2612.09307v1"
-    },
-    "2612.09262": {
-      "id": "2612.09262v1",
-      "kind": "paper",
-      "title": "Early Dark Energy Realization from a Kination-modified Axion Model",
-      "source": "arXiv",
-      "date": "2026-12-06",
-      "text": "In this work we present a phenomenological model of a $k$-essence deformed axion, which contains non-canonical kinetic terms. The model is engineered in such a way so that primordially and during the inflationary regime, the canonical kinetic term dominates, however during the late stages of the radiation domination era, and prior to matter/radiation equality, the non-canonical kinetic term dominates and in effect the axion develops an early dark energy quintessential phase. We show numerically that this scenario is realized and also we show that depending on the initial conditions and the values of the free parameters, the total equation of state parameter can deform smoothly from its radiation domination value $w_{tot}=1/3$ to either the matter domination value $w_{tot}=0$ or an early quintessential dark energy value, which in turn deforms in an oscillating way to the matter domination",
-      "url": "https://arxiv.org/abs/2612.09262v1"
-    },
-    "2612.09251": {
-      "id": "2612.09251v1",
-      "kind": "paper",
-      "title": "DESI Observationally Compatible String-inspired Gravity",
-      "source": "arXiv",
-      "date": "2026-12-06",
-      "text": "Several viable inflationary string-inspired Gauss-Bonnet gravity models with adiabatic inflationary perturbations are considered with regard to their dark energy predictions. These models are viable during the inflationary regime and are compatible with the current observations of the Cosmic Microwave Background radiation and the GW170817 event. Moreover, for the class of models we consider, the inflationary perturbations are adiabatic. We consider six distinct scenarios, in which the scalar field coupling function is connected with the scalar potential. We study the late-time evolution of these models and test them with the latest observational data including the Pantheon+ catalogue with Type Ia supernovae, the Dark Energy Spectroscopic Instrument measurements of baryon acoustic oscillations, the Hubble parameter estimations and data from cosmic microwave background radiation. Six consi",
-      "url": "https://arxiv.org/abs/2612.09251v1"
-    },
-    "2612.09223": {
-      "id": "2612.09223v1",
-      "kind": "paper",
-      "title": "Seen and Heard: The intrinsic populations of Gaia and LIGO-Virgo-KAGRA black holes",
-      "source": "arXiv",
-      "date": "2026-12-06",
-      "text": "Gaia DR4 has revealed a catalog of black holes in binaries with luminous companions. We infer the mass, period, and eccentricity distributions of astrometrically detected black holes using a hierarchical Bayesian analysis correcting for Gaia selection effects. We find that Gaia black hole binaries favor longer orbital periods than a flat-in-log period distribution, as well as a uniform eccentricity distribution. We compare the mass distribution of Gaia black holes with the black holes detected in binary mergers by the LIGO-Virgo-KAGRA detector network. Despite their different binary evolution histories, we find a striking similarity between the two mass distributions, which display a global maximum around black hole masses of $10\\,M_\\odot$ and a tentative secondary maximum around $30\\,M_\\odot$. Our findings suggest that Gaia and LVK's black hole masses are predominantly shaped by stellar",
-      "url": "https://arxiv.org/abs/2612.09223v1"
-    },
-    "2612.09156": {
-      "id": "2612.09156v1",
-      "kind": "paper",
-      "title": "Origin and evolution of galactic magnetic fields",
-      "source": "arXiv",
-      "date": "2026-12-06",
-      "text": "Magnetic fields are central to gamma-ray astronomy: they regulate the acceleration, confinement, and cooling of the relativistic particles that produce gamma rays. In these proceedings, I review the origin and evolution of galactic magnetic fields. After summarizing how these fields are observed and modeled, I discuss seed fields, including constraints on fields in cosmic voids from gamma-ray observations of blazars, and show why amplifying seed fields by gravitational compression or differential rotation alone cannot explain the observed fields. Instead, galactic dynamos convert kinetic energy of turbulence and differential rotation to amplify and organize magnetic fields. I discuss both small-scale and large-scale dynamos, highlight recent results from analytical theory and numerical simulations, and compare the theory with observational benchmarks.",
-      "url": "https://arxiv.org/abs/2612.09156v1"
-    },
-    "2612.09140": {
-      "id": "2612.09140v1",
-      "kind": "paper",
-      "title": "Constraints on interacting viscous dark matter in $w_0w_a$CDM Universe using DESI DR2, Pantheon+, cosmic chronometer, and CMB measurements",
-      "source": "arXiv",
-      "date": "2026-12-06",
-      "text": "We constrain a coupled dark sector in which dark matter (DM) endows a bulk viscosity and exchanges energy with dark energy (DE) through the non-linear kernel $Q=βHρ_{dm}ρ_{de}/(ρ_{dm}+ρ_{de})$, with DE described either by the cosmological constant or by the Chevallier-Polarski-Linder (CPL) parametrization. The viscosity is modelled as a power law of the DM density with a free exponent. We analyse eight models obtained by activating and deactivating the interaction and the viscosity, using cosmic chronometers, DESI DR2 baryon acoustic oscillations, Pantheon+ supernovae calibrated with SH0ES Cepheid hosts, and the Planck 2018 cosmic microwave background distance priors. We then compare them through the Bayesian evidence computed with nested sampling. We also derive closed-form solutions for the interacting dark sector, and evaluate all early-Universe quantities with the DM density at recom",
-      "url": "https://arxiv.org/abs/2612.09140v1"
-    },
-    "2612.09129": {
-      "id": "2612.09129v1",
-      "kind": "paper",
-      "title": "The Role of Ice Composition and Temperature in CO$_2$ Segregation under Astrophysical Conditions",
-      "source": "arXiv",
-      "date": "2026-12-06",
-      "text": "Interstellar ice mantles in dense clouds, protostellar envelopes, and protoplanetary disks are dominated by H$_2$O with substantial contributions from CO$_2$, CO, and other volatile species. CO$_2$ can exist in both mixed and relatively pure ice environments, with the presence of pure CO$_2$ ice frequently used to infer ice thermal processing resulting in ice segregation and distillation. To better constrain the impact of ice thermal processing on the subsequent ice composition, we investigate CO$_2$ segregation from H$_2$O-rich ices by thermally annealing mixed molecular ices under ultrahigh vacuum conditions and monitoring their evolution with in situ infrared spectroscopy. We find that segregation is strongly controlled by both ice composition and temperature: the segregated fraction increases steeply with the initial CO$_2$:H$_2$O ratio, CO enhances segregation in CO$_2$-poor ternary",
-      "url": "https://arxiv.org/abs/2612.09129v1"
-    },
-    "2612.09128": {
-      "id": "2612.09128v1",
-      "kind": "paper",
-      "title": "Subgrid Invariant Simulation Inference of Lyman Continuum Escape Utilizing Nebular Diagnostics",
-      "source": "arXiv",
-      "date": "2026-12-06",
-      "text": "Inferring the Lyman Continuum (LyC) escape fraction ($f_\\mathrm{esc}$) of high-redshift galaxies is crucial for identifying the sources of reionization. Because direct measurements of $f_\\mathrm{esc}$ are impossible at high redshift due to intervening neutral hydrogen in the intergalactic medium (IGM), numerous diagnostics have instead been proposed to infer $f_\\mathrm{esc}$ indirectly. Many such diagnostics have been developed using numerical simulations of galaxy formation; however, it remains unknown whether these theoretically-motivated calibrations are invariant to subgrid physics. Using MEGATRON, a suite of cosmological radiation hydrodynamics simulations of high-redshift galaxies, we aim to develop theoretical models for inferring $f_\\mathrm{esc}$ that remain invariant to the range of subgrid choices implemented in the simulation suite. Experimenting with nebular diagnostics, we f",
-      "url": "https://arxiv.org/abs/2612.09128v1"
-    },
-    "2612.09075": {
-      "id": "2612.09075v1",
-      "kind": "paper",
-      "title": "Unveiling Compact Objects with Radial Velocity and Astrometry: I. A Sample from 35 Million Radial Velocities and the {\\it Gaia} DR4 Non-Single Star Catalog",
-      "source": "arXiv",
-      "date": "2026-12-06",
-      "text": "A number of dormant compact objects in detached binaries have been discovered through radial velocity and astrometry, enabling the construction of a more complete mass distribution function for them. Recently, {\\it Gaia} DR4 released a non-single-star two-body orbit catalog containing more than 0.6 million single-lined binaries, offering an unprecedented sample for uncovering compact objects in binaries. By combining its orbital solutions with multi-epoch radial velocities from several large spectroscopic surveys, we identified 719 binaries with reliable Keplerian solutions and mass functions above $0.1\\,M_{\\odot}$. We further selected systems with a minimum mass of companion greater than $1\\,M_{\\odot}$ and a mass ratio below unity, yielding 33 newly identified high-confidence compact object candidates. Among them, two candidates have minimum masses exceeding $2\\,M_{\\odot}$, placing them",
-      "url": "https://arxiv.org/abs/2612.09075v1"
     },
     "doi:10.3847/1538-4357/aeb87d": {
       "id": "doi:10.3847/1538-4357/aeb87d",
@@ -12389,13 +12254,13 @@
       "url": "https://arxiv.org/abs/2612.13850v1"
     },
     "2612.13842": {
-      "id": "2612.13842v1",
+      "id": "2612.13842v2",
       "kind": "paper",
       "title": "Ultra compact dwarfs as tidal remnants of nucleated dwarf galaxies",
       "source": "arXiv",
       "date": "2026-12-09",
       "text": "The origin of ultra compact dwarfs ( UCDs: $M_*\\sim 10^6-10^8M_\\odot$, $R_h \\sim 10-50$ pc) remains an open question. The two most likely formation scenarios include the tidal evolution of a nucleated dwarf galaxy, and a monolithic scenario dominated by the assembly of a massive star cluster. Recently, the discovery of diffuse stellar envelopes and tidal streams around some UCDs in the Virgo cluster has provided support for the tidal scenario. However, the measured mass and small size of the envelopes are at odds with the expectations from simple tidal evolutionary tracks of dark matter dominated dwarfs. Here, we use the novel AEGIS analytical framework, which enables the modeling of the tidal disruption of multiple-component galaxies (e.g., a two-component stellar component including nucleus and envelope, embedded in a cuspy dark matter halo), to analyze the mass-size evolution of nucle",
-      "url": "https://arxiv.org/abs/2612.13842v1"
+      "url": "https://arxiv.org/abs/2612.13842v2"
     },
     "2612.13836": {
       "id": "2612.13836v1",
@@ -13413,6 +13278,123 @@
       "date": "2026-12-11",
       "text": "Get ready to catch one of the year’s annual meteor showers at its best. Over the past few years, the December Geminids have overtaken the August Perseids as the top annual meteor shower to watch. 2026 shouldn’t disappoint, as the waxing crescent Moon won’t spoil the show. The 2026 Geminids peak on Monday, December 14th. The Geminids generally have a broad peak spanning 22 hours or so…",
       "url": "https://www.universetoday.com/articles/from-frost-to-fire-catching-the-december-2026-geminid-meteors"
+    },
+    "2612.15611": {
+      "id": "2612.15611v1",
+      "kind": "paper",
+      "title": "Dual AGNs from Supermassive Black Hole Pairs in Horizon Run 5",
+      "source": "arXiv",
+      "date": "2026-12-09",
+      "text": "We present the demographics of supermassive black hole (SMBH) pairs and dual active galactic nuclei (AGNs) in Horizon Run 5 (HR5), a cosmological hydrodynamic simulation with a gigaparsec-scale volume and kiloparsec resolution. During the run, HR5 removes 789,115 SMBH sink particles from close pairs. The recovered sink-particle histories resolve 73 percent of the removals between consecutive outputs. For each resolved removal we assign a primary, the surviving SMBH most likely to have swallowed the removed SMBH, and call the resulting event a possible binary capture. The histories identify neither the actual partner nor any subsequent physical coalescence. Most removed SMBHs remain near the seed mass and dominate the measured rate of possible binary captures. Across the 17 outputs with AGN catalogues, we select 12,620 active pairs with three-dimensional separations from 0.5 to 30 pkpc in",
+      "url": "https://arxiv.org/abs/2612.15611v1"
+    },
+    "2612.15602": {
+      "id": "2612.15602v1",
+      "kind": "paper",
+      "title": "Galactic rotation curves from non-Dirichlet General Relativity without dark matter",
+      "source": "arXiv",
+      "date": "2026-12-09",
+      "text": "We investigate whether the galactic mass discrepancy can arise from a non-Dirichlet variational principle of General Relativity (ND-GR), without introducing dark matter haloes or modifying the Einstein--Hilbert (EH) action. Treating a galaxy as a finite gravitational system, we develop a method of statistical coarse-graining of the canonical geometrical contributions and derive effective Einstein field equations with an additional geometrical source. In the stationary weak-field regime, this framework yields an effectively pressureless geometrical sector sourced by the observed baryonic matter distribution. We derive new solutions for the gravitational potential that predict galactic rotation curves. We test these predictions using 143 galaxies from the Spitzer Photometry and Accurate Rotation Curves (SPARC) database and compare them with cosmologically constrained and unconstrained Nava",
+      "url": "https://arxiv.org/abs/2612.15602v1"
+    },
+    "2612.14676": {
+      "id": "2612.14676v1",
+      "kind": "paper",
+      "title": "Shaping Cosmic Expansion with a Time-Asymmetric Vacuum",
+      "source": "arXiv",
+      "date": "2026-12-08",
+      "text": "We reconstruct a spatially flat vacuum solution of time-asymmetric gravity that satisfies the Schwarzian cosmological sum rule. In this theory the Hamiltonian constraint is modified by the global spatial volume and the trace of the gravitational momentum. The solution admits an initial coasting limit followed by early accelerated expansion and a smooth transition through intermediate deceleration to a late-time de Sitter expansion. The Schwarzian of the scale factor must change sign at least once in each of the three phases. We further discuss the effective equation of state of the modified vacuum and derive the condition for crossing the phantom divide.",
+      "url": "https://arxiv.org/abs/2612.14676v1"
+    },
+    "2612.14548": {
+      "id": "2612.14548v1",
+      "kind": "paper",
+      "title": "Pattern method for testing variability of physical constants",
+      "source": "arXiv",
+      "date": "2026-12-07",
+      "text": "This paper presents a method for comparing identical molecular spectral line patterns that avoids the ambiguity associated with the choice of rest-frame reference frequencies when testing the Standard Model of particle physics through a search for spatial and/or temporal variations of the fundamental physical constant mu = m_e/m_p - the electron-to-proton mass ratio. It is shown that the pattern method provides a robust estimate of the quantity Delta mu/mu = (mu_obs - mu_lab)/mu_lab and an uncertainty sigma_Delta mu/mu several times smaller than that of the traditional radial velocity method. As an example, the processing of four methanol (CH3OH) emission lines toward the dark cloud cores L183 and L1544 using the pattern method is considered. The obtained 1 sigma upper limit on spatial variations of mu at the 1.5 * 10^(-8) level is the tightest constraint established to date using Galact",
+      "url": "https://arxiv.org/abs/2612.14548v1"
+    },
+    "rss:physorg:881b5b8b41112515012f2279": {
+      "id": "rss:physorg:881b5b8b41112515012f2279",
+      "kind": "secondary",
+      "title": "This autonomous hovering robot could explore lunar lava tubes",
+      "source": "Phys.org 天文",
+      "date": "2026-12-12",
+      "text": "Lava tubes could be the key to exploring the moon, and maybe Mars, too. They're natural, ready-made subsurface shelters that could be turned into habitable places, even laboratories, with some work. But they need more thorough exploration before we can know that for sure.",
+      "url": "https://phys.org/news/2026-12-autonomous-robot-explore-lunar-lava.html"
+    },
+    "rss:physorg:0bdd5b15fbd30508d15dc1bb": {
+      "id": "rss:physorg:0bdd5b15fbd30508d15dc1bb",
+      "kind": "secondary",
+      "title": "Roman's detailed view of a changing galaxy",
+      "source": "Phys.org 天文",
+      "date": "2026-12-12",
+      "text": "The Nancy Grace Roman Space Telescope's (NGRST) first images earned all the enthusiasm they generated when they were released earlier this week. The colorful and stunning images of the Orion Nebula and the Carina Nebula Complex ignited our brains' wonder centers. However, one of the less colorful images tells a story that's equally fascinating, even if it's not as gaudy as some of the Roman's other initial images.",
+      "url": "https://phys.org/news/2026-12-roman-view-galaxy.html"
+    },
+    "rss:physorg:915a5fc5952655ce994a202a": {
+      "id": "rss:physorg:915a5fc5952655ce994a202a",
+      "kind": "secondary",
+      "title": "A lunar voyage, a dog's survival tale and other stories that made us smile in 2026",
+      "source": "Phys.org 天文",
+      "date": "2026-12-12",
+      "text": "Between the wars, economic upheaval and political intrigue, 2026 also delivered moments of joy and wonder, both big and small.",
+      "url": "https://phys.org/news/2026-12-lunar-voyage-dog-survival-tale.html"
+    },
+    "rss:universetoday:d7ebe7bda091f1f096d8c845": {
+      "id": "rss:universetoday:d7ebe7bda091f1f096d8c845",
+      "kind": "secondary",
+      "title": "Chinese Probe Collects Sample From Rocky Asteroid — So What's Next?",
+      "source": "Universe Today",
+      "date": "2026-12-12",
+      "text": "China has become the third nation to collect samples from an asteroid, thanks to the Tianwen-2 spacecraft's rendezvous with a space rock called Kamoʻoalewa — but there's much, much more to come.",
+      "url": "https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next"
+    },
+    "rss:nasa:ecbf1e2777cb399c99cb12f9": {
+      "id": "rss:nasa:ecbf1e2777cb399c99cb12f9",
+      "kind": "secondary",
+      "title": "Historical Wind Tunnel Gallery",
+      "source": "NASA 新闻",
+      "date": "2026-12-12",
+      "text": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of […]",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/"
+    },
+    "rss:nasa:ac4fc30a47316338208588e3": {
+      "id": "rss:nasa:ac4fc30a47316338208588e3",
+      "kind": "secondary",
+      "title": "Basic Object Motion",
+      "source": "NASA 新闻",
+      "date": "2026-12-12",
+      "text": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves […]",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/"
+    },
+    "rss:nasa:db607302f9fc3096c1e2c7ef": {
+      "id": "rss:nasa:db607302f9fc3096c1e2c7ef",
+      "kind": "secondary",
+      "title": "Motion of Free Falling Object",
+      "source": "NASA 新闻",
+      "date": "2026-12-12",
+      "text": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of […]",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/"
+    },
+    "rss:nasa:2514b2c1b32ed246a11b8b45": {
+      "id": "rss:nasa:2514b2c1b32ed246a11b8b45",
+      "kind": "secondary",
+      "title": "Free Fall without Air Resistance",
+      "source": "NASA 新闻",
+      "date": "2026-12-12",
+      "text": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g: \\[\\LARGE W=m\\cdot g\\ \\] Free Falling the value of g is 9.8 […]",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/"
+    },
+    "rss:nasa:a45ae1759ecdbc29e781d411": {
+      "id": "rss:nasa:a45ae1759ecdbc29e781d411",
+      "kind": "secondary",
+      "title": "Falling Object with Air Resistance",
+      "source": "NASA 新闻",
+      "date": "2026-12-12",
+      "text": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravitational […]",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/"
     }
   },
   "feedback": {
@@ -63950,7 +63932,7 @@
         ]
       },
       "2612.10982": {
-        "title": "Proper Motions of M31 and M33 Using Supergiant Stars with Gaia DR4: Tighter Constraints on a Milky Way--Andromeda Merger",
+        "title": "Proper Motions of M31 and M33 From Gaia DR4: Tighter Constraints on a Milky Way--Andromeda Merger",
         "categories": [
           "astro-ph.GA"
         ],
@@ -69329,6 +69311,55 @@
           "Ran Li",
           "Hsi-An Pan"
         ]
+      },
+      "2612.15611": {
+        "title": "Dual AGNs from Supermassive Black Hole Pairs in Horizon Run 5",
+        "categories": [
+          "astro-ph.GA"
+        ],
+        "authors": [
+          "Juhan Kim",
+          "Jihye Shin",
+          "Jaehyun Lee",
+          "Yonghwi Kim"
+        ]
+      },
+      "2612.15602": {
+        "title": "Galactic rotation curves from non-Dirichlet General Relativity without dark matter",
+        "categories": [
+          "astro-ph.GA"
+        ],
+        "authors": [
+          "K. Sravan Kumar",
+          "Wolfgang J. R. Enzi",
+          "David Bacon"
+        ]
+      },
+      "2612.14676": {
+        "title": "Shaping Cosmic Expansion with a Time-Asymmetric Vacuum",
+        "categories": [
+          "gr-qc",
+          "astro-ph.CO",
+          "hep-th",
+          "math-ph"
+        ],
+        "authors": [
+          "Soumya Chakrabarti",
+          "Michael R. R. Good"
+        ]
+      },
+      "2612.14548": {
+        "title": "Pattern method for testing variability of physical constants",
+        "categories": [
+          "astro-ph.GA",
+          "astro-ph.IM",
+          "hep-ex"
+        ],
+        "authors": [
+          "J. S. Vorotyntseva",
+          "S. A. Levshakov",
+          "J. L. Hou"
+        ]
       }
     }
   },
@@ -69338,6 +69369,7 @@
     "weekly:2026-11-08:2026-11-15": "2026-11-15",
     "weekly:2026-11-15:2026-11-22": "2026-11-22",
     "weekly:2026-11-22:2026-11-29": "2026-11-29",
-    "weekly:2026-11-29:2026-12-06": "2026-12-06"
+    "weekly:2026-11-29:2026-12-06": "2026-12-06",
+    "weekly:2026-12-06:2026-12-13": "2026-12-13"
   }
 }
