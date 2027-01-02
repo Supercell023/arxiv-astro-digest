@@ -2927,7 +2927,22 @@
     "2612.50518": "2027-01-01",
     "2612.50173": "2027-01-01",
     "2612.50200": "2027-01-01",
-    "2612.50675": "2027-01-01"
+    "2612.50675": "2027-01-01",
+    "2612.51160": "2027-01-02",
+    "2612.51003": "2027-01-02",
+    "2612.50268": "2027-01-02",
+    "2612.51144": "2027-01-02",
+    "2612.50140": "2027-01-02",
+    "doi:10.1051/0004-6361/202664320": "2027-01-02",
+    "rss:universetoday:07ef16e06aa25905f81ba0ca": "2027-01-02",
+    "rss:universetoday:ea6a039e35b97423a6aa76d0": "2027-01-02",
+    "rss:universetoday:24bcaaa33335cdddbd6bb0dc": "2027-01-02",
+    "rss:sciencedaily-physics:f1c33b5af5bedc8fdcbbc507": "2027-01-02",
+    "2612.51135": "2027-01-02",
+    "2612.50787": "2027-01-02",
+    "2612.51083": "2027-01-02",
+    "2612.51035": "2027-01-02",
+    "2612.50386": "2027-01-02"
   },
   "daily": {
     "2026-10-26": {
@@ -3543,24 +3558,31 @@
       "gr-qc": 3,
       "hep-ph": 3,
       "astro-ph.IM": 1
+    },
+    "2027-01-01": {
+      "astro-ph.HE": 1,
+      "astro-ph.GA": 1,
+      "astro-ph.CO": 1,
+      "gr-qc": 1,
+      "hep-ph": 1
     }
   },
   "fetched": {
     "astrobites": "2026-10-26",
-    "aasnova": "2027-01-01",
-    "nasa": "2027-01-01",
-    "physorg": "2027-01-01",
-    "universetoday": "2027-01-01",
+    "aasnova": "2027-01-02",
+    "nasa": "2027-01-02",
+    "physorg": "2027-01-02",
+    "universetoday": "2027-01-02",
     "esa": "2027-01-01",
     "eso": "2026-12-29",
     "desi": "2026-12-29",
     "keck": "2026-12-29",
-    "physorg-physics": "2027-01-01",
-    "sciencedaily-physics": "2027-01-01",
-    "physorg-chemistry": "2027-01-01",
-    "sciencedaily-chemistry": "2027-01-01",
-    "smithsonian-history": "2027-01-01",
-    "sciencedaily-archaeology": "2027-01-01"
+    "physorg-physics": "2027-01-02",
+    "sciencedaily-physics": "2027-01-02",
+    "physorg-chemistry": "2027-01-02",
+    "sciencedaily-chemistry": "2027-01-02",
+    "smithsonian-history": "2027-01-02",
+    "sciencedaily-archaeology": "2027-01-02"
   },
   "observations": {
     "2610.35570": {
@@ -14274,36 +14296,29 @@
     "2612.48759": {
       "day": "2026-12-31",
       "category": "astro-ph.HE"
+    },
+    "2612.51160": {
+      "day": "2027-01-01",
+      "category": "astro-ph.HE"
+    },
+    "2612.51144": {
+      "day": "2027-01-01",
+      "category": "astro-ph.GA"
+    },
+    "2612.51124": {
+      "day": "2027-01-01",
+      "category": "astro-ph.CO"
+    },
+    "2612.51003": {
+      "day": "2027-01-01",
+      "category": "gr-qc"
+    },
+    "2612.50936": {
+      "day": "2027-01-01",
+      "category": "hep-ph"
     }
   },
   "materials": {
-    "doi:10.1093/mnras/stag2422": {
-      "id": "doi:10.1093/mnras/stag2422",
-      "kind": "paper",
-      "title": "Forged in Quenching: Morphological Transformation across Star-forming and Quiescent Galaxies in EAGLE",
-      "source": "MNRAS",
-      "date": "2026-12-26",
-      "text": "The connection between morphology and quenching in central galaxies is well established, but its physical origin remains widely debated. We address this by tracing the main progenitor branches of z = 0 star-forming and quiescent central galaxies in the EAGLE cosmological simulation from z ≳ 4. Their disc-to-total ratio and triaxiality tracks are indistinguishable until z ≈ 1, when both diverge concurrently with the onset of quenching, whereas the size and supermassive black hole (SMBH) mass differences are established earlier. We identify four physically distinct channels linking galaxy morphology and quenching. First, mergers cause size growth, rotation suppression, triaxiality increase, and SMBH growth, with the accumulated SMBH mass subsequently quenching the galaxies. Second, with merger history controlled, galaxy morphology modulates SMBH growth throughout the star-forming phase: co",
-      "url": "https://doi.org/10.1093/mnras/stag2422"
-    },
-    "doi:10.1093/mnras/stag2354": {
-      "id": "doi:10.1093/mnras/stag2354",
-      "kind": "paper",
-      "title": "Photometric redshift estimation of quasars using cross-modal spectral generation with conditional diffusion models",
-      "source": "MNRAS",
-      "date": "2026-12-26",
-      "text": "In imaging-only surveys, the lack of spectroscopic data often substantially limits the accuracy of photometric redshift estimation for quasars. To address this problem, we propose a novel framework that uses cross-modal generation to transfer information learned from paired imaging and spectroscopic training samples to target quasars without spectroscopic observations. It integrates the generated spectral latent features via multimodal fusion to improve photometric redshift estimation. The framework first employs a spectral attention residual autoencoder with Fourier consistency (SpecRA-FC) to compress real high-dimensional spectra into 64-dimensional spectral features. Subsequently, a conditional diffusion model, QuasarCDM, is trained conditioned on five-band (u, g, r, i, z) photometric images. During the inference phase, QuasarCDM derives the generated spectral features directly from t",
-      "url": "https://doi.org/10.1093/mnras/stag2354"
-    },
-    "doi:10.1093/mnras/stag2493": {
-      "id": "doi:10.1093/mnras/stag2493",
-      "kind": "paper",
-      "title": "The Stellar Mass Function of Gas-Rich Galaxies and the Underlying M HI – M star Scaling Relation in the Local Universe",
-      "source": "MNRAS",
-      "date": "2026-12-26",
-      "text": "We estimate the Galaxy Stellar Mass Function (GSMF) of H i gas-rich galaxies using the 100 % ALFALFA (α.100) catalog, ∼98% of which have optical counterparts in the Sloan Digital Sky Survey (SDSS) and a subset of them have counterparts in GALEX-SDSS-WISE Legacy Catalogue-2 (GSWLC-2). We use the mass estimates from this subset which combines UV, optical and IR bands with individual dust corrections to recalibrate optical stellar mass estimates. We use a non-parametric method to estimate the GSMF of these gas-rich galaxies. The resulting, H i selected GSMF is consistent with a single Schechter function with best-fit parameters $\\left\\lbrace \\phi _* (10^{-3}\\, h_{70}^{3}\\, \\mathrm{Mpc}^{-3}\\, \\mathrm{dex}^{-1}), \\log _{10} (M_*/{\\rm M}_{\\odot }) + 2\\log _{10} h_{70}, \\alpha \\right\\rbrace = \\left\\lbrace 2.30^{+0.12}_{-0.12}, \\, 10.83^{+0.01}_{-0.01},\\, -1.14^{+0.02}_{-0.02}\\right\\rbrace$. Ad",
-      "url": "https://doi.org/10.1093/mnras/stag2493"
-    },
     "rss:universetoday:cad44019e39fd0ea8473b42e": {
       "id": "rss:universetoday:cad44019e39fd0ea8473b42e",
       "kind": "secondary",
@@ -14681,78 +14696,6 @@
       "date": "2026-12-27",
       "text": "Follow-up imaging exists for a few dozen microlensing events with Keck and hundreds with HST. Euclid has imaged thousands of historical events, and Roman will observe many more. With pixel scales of about $0.1''$, source and lens stars are mostly blended in both surveys. We present Ephsta, an open source pipeline that fits one, two or N point sources at the sub-pixel level, and test it on controlled simulations. This is the first of a series of papers dedicated to planetary mass measurements with Euclid. Ephsta combines a grid search, a downhill-simplex optimisation, a trust-region reflective refinement, Markov Chain Monte Carlo sampling and separation profiles that reveal degenerate solutions. The number of stars is chosen with a $χ^2$ criterion calibrated on isolated stars. The simulations are $13\\times13$ pixel cutouts with an analytic point spread function (PSF) of FWHM 1.8 pixels an",
       "url": "https://arxiv.org/abs/2612.43052v1"
-    },
-    "2612.42879": {
-      "id": "2612.42879v1",
-      "kind": "paper",
-      "title": "Could the LZ event be from an astrophysical transient?",
-      "source": "arXiv",
-      "date": "2026-12-26",
-      "text": "The LZ experiment has recently reported a single 248~keVr recoil event, which has already generated many hypotheses for its origin. The event's consistency with standard dark-matter weakly interacting massive particle (WIMP) scenarios is poor. If the event had been generated by a coherent elastic neutrino-nucleus scatter, incident neutrino energies of a few hundred MeV would be required. The required flux would furthermore be well above the so-called ``neutrino fog'' level, which suggests that an atmospheric neutrino background is not the origin. However, the neutrino fog assumes a steady-state source. Here we investigate the possibility that the event is due to a transient spike of neutrinos incident in some time window (leaving aside that there is no obvious standard source of few-hundred-MeV neutrinos). The conclusion is that an interpretation of the LZ event as being associated with ",
-      "url": "https://arxiv.org/abs/2612.42879v1"
-    },
-    "2612.42703": {
-      "id": "2612.42703v1",
-      "kind": "paper",
-      "title": "Late-time parity violation in tracer clustering",
-      "source": "arXiv",
-      "date": "2026-12-26",
-      "text": "We consider possible cosmological signals of parity violation generated at late times during the evolution of the Universe's large-scale structure, which could be present even if the primordial fluctuations preserve parity. Using the Effective Field Theory of Large-Scale Structure, we derive leading parity-violating contributions to the bispectrum in redshift space and the trispectrum in real space, including both deterministic and stochastic contributions. We find that two of the five quadrupoles of the redshift-space bispectrum, usually not considered in analyses of galaxy clustering, are sensitive exclusively to parity violation. We also identify a particular non-local momentum dependence of the redshift-space trispectrum, a measurement of which would provide evidence for parity violation directly in the dark-matter sector. In the presence of multiple fluids, such as cold dark matter ",
-      "url": "https://arxiv.org/abs/2612.42703v1"
-    },
-    "2612.42607": {
-      "id": "2612.42607v1",
-      "kind": "paper",
-      "title": "Predicting the Distribution of Metals in the Intergalactic Medium using a Semi-Analytical Model of Galaxy Formation",
-      "source": "arXiv",
-      "date": "2026-12-26",
-      "text": "We present a semi-analytical framework for the inhomogeneous enrichment of the intergalactic medium (IGM), applying the \\texttt{GRUMPY} regulator model to a \\texttt{RAMSES} dark-matter-only simulation. Instead of a fixed metallicity floor, we follow the metals that galaxies eject into supernova-driven wind bubbles, which move with their halos. The IGM metallicity around each halo sets that of the gas accreted by its galaxy. Our model reproduces the large-scale distribution of metals in a hydrodynamical simulation run from the same initial conditions, at a fraction of the computational cost. The gas around a typical halo has about one per cent of the solar metallicity at every redshift. For classical dwarfs ($M_\\star\\sim10^6$--$10^{10}\\,M_\\odot$), our patchy IGM metallicity raises the mass--metallicity relations slightly but systematically compared with a uniform pre-enrichment, most for ",
-      "url": "https://arxiv.org/abs/2612.42607v1"
-    },
-    "2612.42602": {
-      "id": "2612.42602v1",
-      "kind": "paper",
-      "title": "Thorium Abundances in FGK Planet-Host Stars: Galactic Chemical Evolution and Constraints on a Planet-Host Signature",
-      "source": "arXiv",
-      "date": "2026-12-26",
-      "text": "Thorium ($^{232}$Th) is a long-lived radioactive $r$-process element that traces Galactic chemical evolution and serves as an important source of radiogenic heat in rocky planets. We measure Th from the Th\\,II 4019.129\\,Å line in 823 FGK dwarfs observed in the HARPS-GTO program, 154 of which host planets, and obtain reliable abundances for 624 of them, which we use to trace disk enrichment and to compare planet hosts with non-hosts. In these stars $[\\mathrm{Th/Fe}]$ decreases with increasing $[\\mathrm{Fe/H}]$ while $[\\mathrm{Th/Mg}]$ stays flat, showing that Th has been enriched in the Galactic disk on the same timescale as the $α$ elements produced by core collapse supernovae. At fixed $[\\mathrm{Fe/H}]$ and $T_{\\rm eff}$, planet hosts have $[\\mathrm{Th/Fe}]$ lower than non-hosts by $0.031\\pm0.014$\\,dex, a deficit of about $7 \\%$ in Th. This deficit is present in all four Th ratios, rema",
-      "url": "https://arxiv.org/abs/2612.42602v1"
-    },
-    "2612.42528": {
-      "id": "2612.42528v1",
-      "kind": "paper",
-      "title": "Memory burden and diffuse gamma-ray limits on primordial black hole abundance: the effects of Kerr spin, two-peak and continuous mass functions",
-      "source": "arXiv",
-      "date": "2026-12-26",
-      "text": "Memory burden (MB) can allow primordial black holes (PBHs) lighter than $10^{15}$ g to survive to today, with PBHs of different masses existing at different evaporation stages. We study the consequences for diffuse gamma-ray limits using BlackHawk spectra and INTEGRAL/SPI, COMPTEL, EGRET, Fermi-LAT and LHAASO data. For Kerr PBHs, we find that faster early mass loss moves the MB onset to a larger initial mass ($7.8 \\times 10^{14} \\to 9.7 \\times 10^{14}$ g for $a_{*,i}=0 \\to 0.9$, $q=0.5$). For a sharp onset, the Galactic limit can therefore be weaker for rotating PBHs than for nonrotating ones of the same initial mass. Smoothing the onset can reverse this ordering near the transition. For a two-peak mass function in the Frozen prescription we derive the MB index above which adding light PBHs weakens the limit on the total present abundance. Moreover, we show that the allowed abundance can",
-      "url": "https://arxiv.org/abs/2612.42528v1"
-    },
-    "2612.42475": {
-      "id": "2612.42475v1",
-      "kind": "paper",
-      "title": "Constraints on Scale-Dependent $A_{\\rm{L}}(\\ell)$ from Planck and ACT DR6: Phenomenological Exploration and Insights from Combined CMB and Lensing Probes",
-      "source": "arXiv",
-      "date": "2026-12-26",
-      "text": "The CMB lensing amplitude $A_{\\rm L}$ is a key consistency test of the standard $Λ$CDM model, and recent high-resolution data give weak hints of a scale-dependent lensing amplitude. We explore this possibility with a set of phenomenological parametrizations. Using the joint Planck and ACT DR6 data, we define a primary-only dataset P-ACT (TT, TE and EE) and an extended dataset P-ACT+Lensing that adds the joint lensing-potential reconstruction $C_\\ell^{φφ}$. Three forms are considered: the constant $A_{\\rm L}$, a logarithmic form $A_{\\rm L}(\\ell)=A_0+B_0\\log(\\ell/\\ell_0)$, and a power-law form $A_{\\rm L}(\\ell)=A_0+B_0(\\ell/\\ell_0)^{α_{\\rm L}}$, each tested at five pivots $\\ell_0=30,\\ 100,\\ 600,\\ 800$ and $3000$. Sampling is performed with Cobaya and CAMB, and models are compared through $Δ{\\rm DIC}$. For the constant-$A_{\\rm L}$ model we obtain $A_{\\rm L}=1.077\\pm0.041$ from P-ACT and $A_{",
-      "url": "https://arxiv.org/abs/2612.42475v1"
-    },
-    "2612.42416": {
-      "id": "2612.42416v1",
-      "kind": "paper",
-      "title": "Microlensing signatures of ghost-star formation",
-      "source": "arXiv",
-      "date": "2026-12-26",
-      "text": "The idea that a given amount of matter could be configured so that its total gravitational mass is arbitrarily small dates back to the 1960s, and recent exact solutions of the Einstein field equations show that configurations with zero total mass are possible in general relativity, these configurations are known as ghost stars. They require a negative energy density in part of the fluid, and whether they form in nature is unknown. A static ghost star does not deflect light, but its formation requires the mass of the progenitor to decrease, and a microlensing event with a forming ghost star as the lens departs from the constant-mass point-lens model and should be distinguishable. Aiming at characterizing the observability of such event we compute the photometric and astrometric signals of a $1.4\\,M_\\odot$ neutron-star lens that undergo recent formation into a ghost star, with the time sca",
-      "url": "https://arxiv.org/abs/2612.42416v1"
-    },
-    "2612.42364": {
-      "id": "2612.42364v1",
-      "kind": "paper",
-      "title": "Local Group Massive-Star Contamination in Gaia DR4 (Gaia-CRF4): Reference-Frame Spin Bias, Dust Mimicry, and Spurious H$α$ Redshifts in M31 and M33",
-      "source": "arXiv",
-      "date": "2026-12-26",
-      "text": "Evolved massive stars in nearby galaxies can mimic distant quasars in optical and mid-infrared surveys, contaminating the celestial reference frame. Auditing all 632 Gaia Data Release 4 (DR4) FrameRotatorSource spin calibrators inside $r < 2.0^\\circ$ of M31 and $r < 1.0^\\circ$ of M33 against archival spectroscopy, AllWISE photometry, and M31M33Members yields three results: (i) 17 spectroscopically confirmed M31 and M33 massive stars and compact H II regions (9 in M31, 8 in M33; $G = 16.96$--$19.42$, including Hubble--Sandage variable M33 Var A, warm hypergiants, red supergiants, a WN11 Wolf--Rayet star, and nine candidate Luminous Blue Variables) plus 3 photometric red supergiants carry used_for_reference_frame_spin = True in Gaia-CRF4, with 23.5% (4/17) newly added since Gaia-CRF3; (ii) 100% (13/13) of CRF3-inherited stars entered via AllWISE selection (93.3%, 14/15 have circumstellar-d",
-      "url": "https://arxiv.org/abs/2612.42364v1"
     },
     "doi:10.1051/0004-6361/202661925": {
       "id": "doi:10.1051/0004-6361/202661925",
@@ -16202,6 +16145,78 @@
       "date": "2026-12-31",
       "text": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, […]",
       "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/"
+    },
+    "2612.51160": {
+      "id": "2612.51160v1",
+      "kind": "paper",
+      "title": "Not the Black Hole: Gaia Resolves a Flare in an Active Galaxy into a Likely Supernova beside the Nucleus",
+      "source": "arXiv",
+      "date": "2027-01-01",
+      "text": "Flares at the centres of galaxies show how black holes feed and tear stars apart. But stars also explode there, and images from the ground easily blend such a supernova with the nucleus. Gaia can tell them apart: for ten years this satellite scanned the whole sky again and again, resolving details of about $0.1''$. We demonstrate this with a visible flare of 2019 in the Seyfert galaxy NGC 2110, which had been attributed to its active nucleus. Gaia's individual observations, now public, show that the light came from a separate source, $0.65''$ or 110 pc in projection from the black hole. The source outshone the visible nucleus, faded fivefold in 54 days, and was absent both before and after. Its luminosity, its fading and its spectra, also taken by Gaia, show that it was most likely a supernova. To our knowledge, this is the first transient separated from a galaxy's nucleus in Gaia's publ",
+      "url": "https://arxiv.org/abs/2612.51160v1"
+    },
+    "2612.51144": {
+      "id": "2612.51144v1",
+      "kind": "paper",
+      "title": "A Search for Little Red Dots at Cosmic Noon in the JWST-NEXUS Field with Roman Commissioning Data",
+      "source": "arXiv",
+      "date": "2027-01-01",
+      "text": "We present a systematic search for Little Red Dots (LRDs) at $1<z<4$ using Roman commissioning data in the JWST-NEXUS field around the North Ecliptic Pole, combined with public data from JWST, Euclid and Subaru. We select 18 strong LRD candidates in this redshift range, over an area of $452 \\mathrm{arcmin}^2$ with full imaging coverage from all facilities. To improve selection completeness, we combine three complementary approaches for (rest) optically red and compact sources using color-color diagrams, continuum slope diagrams, and spectral energy distribution (SED) fitting. Our results show that SED fitting is particularly effective because it captures both the V-shaped UV-optical continuum and the near-infrared turnover characteristic of high-redshift LRDs. We emphasize the necessity of deep photometry beyond 2 microns to constrain the pseudo-blackbody optical emission of LRDs and the",
+      "url": "https://arxiv.org/abs/2612.51144v1"
+    },
+    "2612.51124": {
+      "id": "2612.51124v1",
+      "kind": "paper",
+      "title": "Primordial magnetic fields through the Reheating conductivity gap",
+      "source": "arXiv",
+      "date": "2027-01-01",
+      "text": "The magnetic fields observed on cosmological scales, often explained with inflationary magnetogenesis mechanisms, are one of the most compelling avenues to probe the early universe. On the other hand, predicting observable quantities requires that we also take into account the post-inflationary evolution of the magnetic and electric fields generated during inflation. Working with simple Ratra-type models of magnetogenesis, we show that the uncertainty in the pre-BBN expansion and conductivity histories can shape observable primordial magnetic fields (PMFs) even on scales that later obey flux freezing. We perform exact mode-matching of the gauge field and its time derivative at the end of inflation, modeling the reheating stage with a constant effective equation of state and negligible conductivity. This reveals a scale-dependent redistribution of energy between the electric and magnetic ",
+      "url": "https://arxiv.org/abs/2612.51124v1"
+    },
+    "2612.51003": {
+      "id": "2612.51003v1",
+      "kind": "paper",
+      "title": "Discrete teleparallel quantum cosmology",
+      "source": "arXiv",
+      "date": "2027-01-01",
+      "text": "We develop a formulation of quantum cosmology based on a simplicial discretization of teleparallel gravity, viewed as a gauge theory of the noncompact translation group $\\mathrm{T}(4)$. Localized Burgers fluxes through dual faces encode Weitzenböck torsion. In spatially flat Friedmann-Lemaître-Robertson-Walker (FLRW) spacetime, the projection of each Burgers vector onto its hinge vanishes. Nevertheless, retaining isotropic inter-hinge cross terms in the squared torsion trace yields a discrete action with the correct classical FLRW normalization. In minisuperspace, the intensive dual-plane Burgers flux is proportional to the canonical momentum conjugate to the extensive hinge area. Polymer regularization of this flux reproduces the form of the effective Friedmann equation of standard loop quantum cosmology without introducing an $\\mathrm{SU}(2)$ connection. For ordinary matter, a quantum ",
+      "url": "https://arxiv.org/abs/2612.51003v1"
+    },
+    "2612.50936": {
+      "id": "2612.50936v1",
+      "kind": "paper",
+      "title": "Topological Freeze-in of Dark Matter",
+      "source": "arXiv",
+      "date": "2027-01-01",
+      "text": "A confining dark sector can carry an exactly conserved topological `Skyrme' current which measures dark baryon number. Gauging the Skyrme current gives rise to the topological portal, and the dark sector can be connected to the Standard Model via kinetic mixing of the $Z'$ with the hypercharge gauge boson, leading to a mass dimension seven portal operator of the form $Z'\\partial χ\\partial χ\\partial χ$. We highlight that such an operator construction is ideal for realizing a high-dimensional UV freeze-in scenario, which we call topological freeze-in. If the mass of the $Z'$ mediator is sufficiently large compared to the highest temperature of the Standard Model thermal bath ($m_{Z'}\\gg T_{\\rm Max}$) that the mediator can be integrated out, this presents a compelling example of a dimension nine freeze-in operator. Notably, if reheating is not instantaneous, then the dark matter abundance p",
+      "url": "https://arxiv.org/abs/2612.50936v1"
+    },
+    "rss:universetoday:07ef16e06aa25905f81ba0ca": {
+      "id": "rss:universetoday:07ef16e06aa25905f81ba0ca",
+      "kind": "secondary",
+      "title": "5 Survival Strategies for Life on Mars",
+      "source": "Universe Today",
+      "date": "2027-01-02",
+      "text": "Astrobiologists have laid out five adaptation strategies that life forms could use to survive under the harsh conditions on Mars — and have even described a hypothetical microbe capable of combining several of those strategies.",
+      "url": "https://www.universetoday.com/articles/5-survival-strategies-for-life-on-mars"
+    },
+    "rss:universetoday:ea6a039e35b97423a6aa76d0": {
+      "id": "rss:universetoday:ea6a039e35b97423a6aa76d0",
+      "kind": "secondary",
+      "title": "A Hot Active Star is Sucking the Gas Away from its Planet",
+      "source": "Universe Today",
+      "date": "2027-01-02",
+      "text": "Life can be tough for a newborn planet circling close to an active young star. Stellar winds can blow the planet's atmosphere into space, leaving behind a forlorn-looking surface. Radiation can bake the landscape, as well. Now, astronomers have spotted a young Neptune-sized planet that's having its atmosphere sucked away and funneled toward its parent star…",
+      "url": "https://www.universetoday.com/articles/a-hot-active-star-is-sucking-the-gas-away-from-its-planet"
+    },
+    "rss:universetoday:24bcaaa33335cdddbd6bb0dc": {
+      "id": "rss:universetoday:24bcaaa33335cdddbd6bb0dc",
+      "kind": "secondary",
+      "title": "Why We Still Can’t Agree If We’ve Found Alien Life—And How to Fix It",
+      "source": "Universe Today",
+      "date": "2027-01-01",
+      "text": "It’s become a recurring theme in recent years: scientists find something that might indicate that there’s life on another planet. The media goes crazy, other scientists start arguing about the claims in public, then the press cycle moves on, the excitement fades away, and most people are unclear about whether we actually discovered anything in the first place…",
+      "url": "https://www.universetoday.com/articles/why-we-still-cant-agree-if-weve-found-alien-lifeand-how-to-fix-it"
     }
   },
   "feedback": {
@@ -86544,6 +86559,67 @@
         "authors": [
           "D. Vujičić",
           "R. Pavlović"
+        ]
+      },
+      "2612.51160": {
+        "title": "Not the Black Hole: Gaia Resolves a Flare in an Active Galaxy into a Likely Supernova beside the Nucleus",
+        "categories": [
+          "astro-ph.HE",
+          "astro-ph.GA"
+        ],
+        "authors": [
+          "Alexander Plavin"
+        ]
+      },
+      "2612.51144": {
+        "title": "A Search for Little Red Dots at Cosmic Noon in the JWST-NEXUS Field with Roman Commissioning Data",
+        "categories": [
+          "astro-ph.GA"
+        ],
+        "authors": [
+          "Zhiwei Pan",
+          "Yue Shen",
+          "Ming-Yang Zhuang",
+          "Qiaoya Wu",
+          "Jason Reeves",
+          "Feige Wang",
+          "Yilun Ma",
+          "Alex Kiely"
+        ]
+      },
+      "2612.51124": {
+        "title": "Primordial magnetic fields through the Reheating conductivity gap",
+        "categories": [
+          "astro-ph.CO"
+        ],
+        "authors": [
+          "Arko Bhaumik",
+          "Nilanjandev Bhaumik",
+          "Suddhasattwa Brahma"
+        ]
+      },
+      "2612.51003": {
+        "title": "Discrete teleparallel quantum cosmology",
+        "categories": [
+          "gr-qc",
+          "astro-ph.CO",
+          "hep-th"
+        ],
+        "authors": [
+          "Rudranil Roy",
+          "Giovanni Otalora"
+        ]
+      },
+      "2612.50936": {
+        "title": "Topological Freeze-in of Dark Matter",
+        "categories": [
+          "hep-ph",
+          "astro-ph.CO"
+        ],
+        "authors": [
+          "Bhaskar Das",
+          "Sagnik Mukherjee",
+          "James Unwin"
         ]
       }
     }
